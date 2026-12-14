@@ -1,0 +1,11 @@
+# Runtime dependencies for scripts/ — install at runtime if missing:
+#   python -m pip install -r requirements.txt
+# Versions tested during local self-check; newer compatible versions are fine.
+
+python-pptx>=1.0.2
+PyMuPDF>=1.23.0
+matplotlib>=3.7
+numpy>=1.24
+
+# Optional (used only by render_check.py on Windows when LibreOffice is absent):
+# pywin32>=306
